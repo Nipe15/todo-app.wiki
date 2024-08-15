@@ -5,7 +5,7 @@
  hent app data i lokal lager
  kald dataRecieved med data
 
-###dataRecieved kræver data
+####dataRecieved kræver data
  kald errorHandling
  kald variabel Hdata
  Kald variabel Ldata
