@@ -13,7 +13,7 @@
      kald buildList med Ldata
      check dataformat
      hvis ok: 
-   sorter data til Ldata og Hdata
+     sorter data til Ldata og Hdata
      ellers:
      send besked om error til errorHandling 
 
